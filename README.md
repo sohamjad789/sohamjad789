@@ -3,6 +3,17 @@
 Computer Science student at Texas A&M University interested in full-stack development, data engineering, machine learning, embedded systems, and building practical software.
 
 ## 👨‍💻 Featured Projects
+### [PartSwap – AI-Powered Electronic Component Verification](https://github.com/sohamjad789/partswap))
+
+**Python · FastAPI · React · TypeScript · NVIDIA Nemotron · PyMuPDF**
+
+Built an electronic component verification platform that evaluates potential replacement parts using deterministic electrical checks and AI-assisted datasheet analysis.
+
+* Developed a FastAPI backend that checks electrical specifications, packages, and pinouts across 5 component categories
+* Combined NVIDIA Nemotron tool calling with deterministic guardrails, reducing unsafe approvals from 11 to 1 versus basic matching across 20 labeled test cases
+* Built a datasheet extraction pipeline and evaluated 51 specifications across 7 components against human-verified reference data
+* Implemented caching, retries, timeouts, and rule-based fallbacks so the core verification workflow remains available during AI service failures
+* Contributed to a backend regression suite of 267 passing tests
 
 ### [Soccer Player Market Value Predictor](https://github.com/sohamjad789/Soccer-Player-Valuation)
 
