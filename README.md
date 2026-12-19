@@ -3,7 +3,7 @@
 Computer Science student at Texas A&M University interested in full-stack development, data engineering, machine learning, embedded systems, and building practical software.
 
 ## 👨‍💻 Featured Projects
-### [PartSwap – AI-Powered Electronic Component Verification](https://github.com/sohamjad789/partswap))
+### [PartSwap – AI-Powered Electronic Component Verification](https://github.com/sohamjad789/partswap)
 
 **Python · FastAPI · React · TypeScript · NVIDIA Nemotron · PyMuPDF**
 
